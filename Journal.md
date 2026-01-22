@@ -1,1 +1,1 @@
-Welcome to the SYS-255-01 wiki!
+Welcome to the Mohamed Abdi wiki!
