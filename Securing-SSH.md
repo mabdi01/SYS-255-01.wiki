@@ -50,6 +50,7 @@ overall, journalctl -u sshd provides more detailed SSH logs, covering both succe
 
 
 • Individual labs may also contain specific items to include or questions to answer within your tech journal. 
+how you secured SSH from remote root access on Rocky:
 
 Steps to Secure SSH from Remote Root Access on Rocky Linux:
 1. Edit SSH Configuration File:
@@ -70,3 +71,9 @@ Login should fail with "Permission denied"
 5. Verify in Logs:
 bashlast -f /var/log/btmp
 journalctl -u sshd | grep -i "failed"
+
+
+
+describe the difference between /var/log/btmp and journalctl -u sshd:
+
+Only unsuccessful login attempts are stored in /var/log/btmp, however journalctl -u sshd gives complete SSH logs that include both successful and unsuccessful logins as well as additional SSH activity.
