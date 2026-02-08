@@ -34,7 +34,7 @@ ssh root@dhcp01 (Test root login - should fail after securing)
 
 
 
-
+ Any problems you ran into during the lab, and what troubleshooting steps you took to fix them. 
 
 I wasn't sure which line in the sshd_config file to modify at first. I changed it from yes to no, deleted the comment, and looked up PermitRootLogin. The root login continued to function after that, so I realized I had neglected to restart the SSH service and executed sudo systemctl restart sshd.
 
