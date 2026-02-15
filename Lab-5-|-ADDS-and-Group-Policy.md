@@ -16,7 +16,8 @@ Deliverable 4: For your Tech Journal Entry - Create a detailed plan of how to pr
 
 
 Tech Journal: Lab Exam Preparation Plan
-1. Network Map (Visual Topology) -images is in the ADDS Lab
+1. Network Map (Visual Topology)—The visual diagram is in the ADDS Lab, as it couldn't be paste in GitHub.
+
 This diagram shows how my virtual machines are connected. The pfSense firewall acts as the gateway to the internet, while all other servers live on a private internal network.
 
 2. Device Configuration Table
